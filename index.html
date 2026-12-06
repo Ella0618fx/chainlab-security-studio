@@ -87,7 +87,7 @@
     {id:11155111,chainNamespace:'eip155',caipNetworkId:'eip155:11155111',name:'Sepolia',nativeCurrency:{decimals:18,name:'Sepolia Ether',symbol:'ETH'},rpcUrls:{default:{http:['https://ethereum-sepolia-rpc.publicnode.com']}}}
    ];
    const adapter=new EthersAdapter();
-   appKit=createAppKit({adapters:[adapter],projectId:'92e8114859c4f101af2b4d8f4a1fba84',networks,metadata:{name:'ChainLab Security Studio',description:'Read-only multi-wallet Web3 security learning dashboard',url:location.origin,icons:[]},features:{analytics:true},themeMode:'dark',themeVariables:{'--w3m-accent':'#a4f2c8'}});
+   appKit=createAppKit({adapters:[adapter],projectId:'061936798043505a7ba7fb0bba3ab4f5',networks,metadata:{name:'ChainLab Security Studio',description:'Read-only multi-wallet Web3 security learning dashboard',url:location.origin,icons:[]},features:{analytics:true},themeMode:'dark',themeVariables:{'--w3m-accent':'#a4f2c8'}});
    $('connectBtn').disabled=false; $('connectBtn').textContent='Connect wallet';
    await refreshAccount();
    $('connectBtn').addEventListener('click',async()=>{try{await appKit.open({view:'Connect'});setTimeout(refreshAccount,1200);setTimeout(refreshAccount,3500);}catch(e){showNotice('Wallet window could not open: '+(e.message||e));}});
